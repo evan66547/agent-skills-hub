@@ -5,7 +5,7 @@
 **Portable AI agent skills catalog (legal, tech, consumer safety). Load by directory.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-4-blue.svg)](./skills/INDEX.md)
+[![Skills](https://img.shields.io/badge/Skills-5-blue.svg)](./skills/INDEX.md)
 [![简体中文](https://img.shields.io/badge/Docs-简体中文-blue.svg)](./README.zh-CN.md)
 
 </div>
@@ -60,6 +60,7 @@ Full index: **[skills/INDEX.md](./skills/INDEX.md)**
 | Tech | [ai-tech-evaluator](./skills/tech/ai-tech-evaluator/) | Same-day AI feasibility: 5D diagnosis + tiered plans |
 | Tech | [codex-agy](./skills/tech/codex-agy/) | Visible, safe Antigravity CLI runs + Git/test checks |
 | Legal | [demand-letter-generator](./skills/legal/demand-letter-generator/) | Chinese 催款函 from local contracts/invoices (with gates) |
+| Legal | [prc-legal-deai](./skills/legal/prc-legal-deai/) | De-AI Chinese commercial legal docs into Red Circle style with fact/statute locks |
 
 ## Layout
 

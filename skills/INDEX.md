@@ -161,6 +161,38 @@ LPR-based penalty only after user choice and live official rate lookup.
 Not licensed legal advice, formal lawyer letterhead, or process service; no default private archive path; do not edit source evidence.  
 不构成执业律师意见、正式律师函要求或送达程序；无默认私有归档路径；不改动源证据。
 
+### PRC Legal De-AI  
+### 中国大陆民商事法律文书去AI味与红圈所文风润色
+
+| | |
+| --- | --- |
+| **Path / 路径** | [`legal/prc-legal-deai/`](./legal/prc-legal-deai/) |
+| **Main / 主文件** | [SKILL.md](./legal/prc-legal-deai/SKILL.md) |
+| **Intro / 介绍** | [README.md](./legal/prc-legal-deai/README.md) |
+| **References / 参考** | [red-circle-style-guide.md](./legal/prc-legal-deai/references/red-circle-style-guide.md) · [special-formats-and-multidoc.md](./legal/prc-legal-deai/references/special-formats-and-multidoc.md) · [ai-slop-catalog.md](./legal/prc-legal-deai/references/ai-slop-catalog.md) · [fact-statute-lock-redlines.md](./legal/prc-legal-deai/references/fact-statute-lock-redlines.md) |
+| **Examples & Scripts / 样本与脚本** | [red-circle-voice-samples.md](./legal/prc-legal-deai/examples/red-circle-voice-samples.md) · [verify_fact_law_lock.py](./legal/prc-legal-deai/scripts/verify_fact_law_lock.py) · [docx_track_changes.py](./legal/prc-legal-deai/scripts/docx_track_changes.py) |
+| **Status / 状态** | Active / 当前有效 |
+
+**Purpose / 用途**
+
+Polish AI-generated or draft Mainland China civil/commercial legal texts into restrained Red Circle & top commercial litigation counsel prose strictly at the language layer, locking all facts, entities, amounts, dates, and statutory/case citations.  
+在纯语言层将中文民商事法律文书初稿去 AI 味并润色为红圈所及一线商事争议解决律师文风，严格锁定全部事实、主体、金额、日期与法条案号不变。
+
+**Inputs / 输入**
+
+Draft Chinese legal text (`.txt`, `.md`, `.docx`, or pasted prose); optional sub-style preference, `glossary.json`, related case/deal documents, or desensitized voice samples.  
+中文法律文书初稿（粘贴文本或 `.txt` / `.md` / `.docx`）；可选微风格偏好、项目词表 `glossary.json`、关联文书或脱敏参考样本。
+
+**Outputs / 输出**
+
+Clean polished legal prose, optional Word `.docx` with native OOXML Track Changes (`<w:ins>` / `<w:del>`), lock verification report, and separate `[待律师核查]` notes for untouched suspected source defects.  
+干净润色终稿、可选带 Word 原生修订留痕的 `.docx`、事实法条锁定核验报告，以及正文外单独列明的原稿疑似硬伤提示。
+
+**Boundary / 边界**
+
+Language and presentation layer only—not licensed legal advice, statutory lookup, or factual verification; never invents, deletes, or silently alters facts, party names, amounts, dates, or legal citations.  
+仅限语言与呈现层，不构成执业律师意见、法条检索或事实核查；严禁增删或静默改动案件事实、主体全称、金额、日期或法条案号。
+
 ---
 
 ## Adding a skill / 新增 Skill
