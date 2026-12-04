@@ -519,7 +519,7 @@ def analyze(
 def format_report(result: dict[str, Any]) -> str:
     lines: list[str] = []
     status = "PASS" if result["hard_lock_passed"] else "FAIL (检测到事实/法条/主体/词表硬锁定差异)"
-    lines.append(f"=== PRC Legal De-AI v2.0 锁定核验报告 [{status}] ===")
+    lines.append(f"=== Legal Humanizer ZH v2.0 锁定核验报告 [{status}] ===")
     lc = result["length_chars"]
     lines.append(f"字数变化：{lc['source']} -> {lc['edited']} (比例 {lc['ratio']})")
     lines.append("")

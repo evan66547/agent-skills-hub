@@ -1,4 +1,4 @@
-# PRC Legal De-AI
+# Legal Humanizer ZH
 
 **中国大陆民商事法律文书去AI味与红圈所文风润色**
 
@@ -6,7 +6,7 @@
 | --- | --- |
 | Category / 分类 | Legal · 法律工作流 |
 | Status / 状态 | Active · 当前有效 |
-| Path / 路径 | `skills/legal/prc-legal-deai/` |
+| Path / 路径 | `skills/legal/legal-humanizer-zh/` |
 | Main instruction / 主指令 | [`SKILL.md`](./SKILL.md) |
 | Layer / 作用层级 | Language & Style Layer Only · 纯语言与文书呈现层 |
 | Version / 版本 | `v2.0.0` |
@@ -68,7 +68,7 @@ Runs locally on user-supplied drafts. Published examples contain **only syntheti
 ### 使用示例
 
 ```text
-请加载 skills/legal/prc-legal-deai/SKILL.md，按红圈所商事诉讼代理词风格帮我将这份代理词初稿去AI味：
+请加载 skills/legal/legal-humanizer-zh/SKILL.md，按红圈所商事诉讼代理词风格帮我将这份代理词初稿去AI味：
 严禁改动任何案件事实、主体全称、金额日期、证据编号与法条案号；完成后运行 verify_fact_law_lock.py 核验，并导出带 Word 修订留痕的 .docx。
 ```
 

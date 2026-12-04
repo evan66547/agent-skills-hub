@@ -60,7 +60,7 @@ npx skills add evan66547/agent-skills-hub --skill demand-letter-generator
 | 技术与工程 | [AI 技术可行性评估专家](./skills/tech/ai-tech-evaluator/) | 当日可行性：五维诊断与梯次方案 |
 | 技术与工程 | [Codex agy](./skills/tech/codex-agy/) | 可见、安全的 Antigravity CLI 工作流 |
 | 法律工作流 | [中文催款函生成](./skills/legal/demand-letter-generator/) | 本地合同/发票生成催款函（含确认闸门） |
-| 法律工作流 | [民商事法律文书去AI味（红圈风）](./skills/legal/prc-legal-deai/) | 纯语言层去 AI 味、对齐红圈所文风并锁死事实与法条 |
+| 法律工作流 | [中文法律文书去AI味（legal-humanizer-zh）](./skills/legal/legal-humanizer-zh/) | 纯语言层去 AI 味、对齐红圈所文风并锁死事实与法条 |
 
 ## 仓库结构
 

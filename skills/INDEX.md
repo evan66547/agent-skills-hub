@@ -161,16 +161,16 @@ LPR-based penalty only after user choice and live official rate lookup.
 Not licensed legal advice, formal lawyer letterhead, or process service; no default private archive path; do not edit source evidence.  
 不构成执业律师意见、正式律师函要求或送达程序；无默认私有归档路径；不改动源证据。
 
-### PRC Legal De-AI  
-### 中国大陆民商事法律文书去AI味与红圈所文风润色
+### Legal Humanizer ZH  
+### 中文法律文书去AI味（红圈所文风润色）
 
 | | |
 | --- | --- |
-| **Path / 路径** | [`legal/prc-legal-deai/`](./legal/prc-legal-deai/) |
-| **Main / 主文件** | [SKILL.md](./legal/prc-legal-deai/SKILL.md) |
-| **Intro / 介绍** | [README.md](./legal/prc-legal-deai/README.md) |
-| **References / 参考** | [red-circle-style-guide.md](./legal/prc-legal-deai/references/red-circle-style-guide.md) · [special-formats-and-multidoc.md](./legal/prc-legal-deai/references/special-formats-and-multidoc.md) · [ai-slop-catalog.md](./legal/prc-legal-deai/references/ai-slop-catalog.md) · [fact-statute-lock-redlines.md](./legal/prc-legal-deai/references/fact-statute-lock-redlines.md) |
-| **Examples & Scripts / 样本与脚本** | [red-circle-voice-samples.md](./legal/prc-legal-deai/examples/red-circle-voice-samples.md) · [verify_fact_law_lock.py](./legal/prc-legal-deai/scripts/verify_fact_law_lock.py) · [docx_track_changes.py](./legal/prc-legal-deai/scripts/docx_track_changes.py) |
+| **Path / 路径** | [`legal/legal-humanizer-zh/`](./legal/legal-humanizer-zh/) |
+| **Main / 主文件** | [SKILL.md](./legal/legal-humanizer-zh/SKILL.md) |
+| **Intro / 介绍** | [README.md](./legal/legal-humanizer-zh/README.md) |
+| **References / 参考** | [red-circle-style-guide.md](./legal/legal-humanizer-zh/references/red-circle-style-guide.md) · [special-formats-and-multidoc.md](./legal/legal-humanizer-zh/references/special-formats-and-multidoc.md) · [ai-slop-catalog.md](./legal/legal-humanizer-zh/references/ai-slop-catalog.md) · [fact-statute-lock-redlines.md](./legal/legal-humanizer-zh/references/fact-statute-lock-redlines.md) |
+| **Examples & Scripts / 样本与脚本** | [red-circle-voice-samples.md](./legal/legal-humanizer-zh/examples/red-circle-voice-samples.md) · [verify_fact_law_lock.py](./legal/legal-humanizer-zh/scripts/verify_fact_law_lock.py) · [docx_track_changes.py](./legal/legal-humanizer-zh/scripts/docx_track_changes.py) |
 | **Status / 状态** | Active / 当前有效 |
 
 **Purpose / 用途**

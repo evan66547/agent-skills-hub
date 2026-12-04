@@ -60,7 +60,7 @@ Full index: **[skills/INDEX.md](./skills/INDEX.md)**
 | Tech | [ai-tech-evaluator](./skills/tech/ai-tech-evaluator/) | Same-day AI feasibility: 5D diagnosis + tiered plans |
 | Tech | [codex-agy](./skills/tech/codex-agy/) | Visible, safe Antigravity CLI runs + Git/test checks |
 | Legal | [demand-letter-generator](./skills/legal/demand-letter-generator/) | Chinese 催款函 from local contracts/invoices (with gates) |
-| Legal | [prc-legal-deai](./skills/legal/prc-legal-deai/) | De-AI Chinese commercial legal docs into Red Circle style with fact/statute locks |
+| Legal | [legal-humanizer-zh](./skills/legal/legal-humanizer-zh/) | De-AI Chinese commercial legal docs into Red Circle style with fact/statute locks |
 
 ## Layout
 

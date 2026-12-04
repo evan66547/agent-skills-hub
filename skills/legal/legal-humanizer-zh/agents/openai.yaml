@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文法律文书去AI味"
+  short_description: "去除中文民商事法律文书AI味并对齐红圈所文风，严格锁定案件事实与法条不变"
+  default_prompt: "使用 $legal-humanizer-zh 帮我润色以下中国大陆民商事法律文书，去除AI套话与机械结构并对齐红圈所克制严谨文风；严禁改动任何案件事实、主体名称、金额日期、证据编号和法条案号，完成后执行锁定校验。"
+policy:
+  allow_implicit_invocation: true

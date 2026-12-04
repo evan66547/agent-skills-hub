@@ -329,7 +329,7 @@ def main() -> int:
     parser.add_argument("--source-text", help="Original .txt/.md file (for standalone .docx generation)")
     parser.add_argument("--edited-text", help="De-AI'd .txt/.md file (for standalone .docx generation)")
     parser.add_argument("--output", required=True, help="Output .docx path with Track Changes enabled")
-    parser.add_argument("--author", default="PRC-Legal-DeAI", help="Revision author shown in Word Track Changes")
+    parser.add_argument("--author", default="Legal-Humanizer-ZH", help="Revision author shown in Word Track Changes")
     parser.add_argument(
         "--allow-lock-diff",
         action="store_true",
